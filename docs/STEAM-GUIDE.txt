@@ -1,0 +1,11 @@
+Elin · Vanilla+ RU
+
+Русский Elin с восемью совместно установленными компонентами: сравнение экипировки, свойства магии, оценка еды и предметов, масштаб карты и удобная вагонетка. Сохраняет устройство исходной игры и помогает разбираться в её глубине.
+
+Состав: Elin Russian 0.23.362 · авторский ресурс; Compare Equipment 2.0.0; Grid Status DLL 1.1.1 · package 0.23.351; Magic Tips package 0.23.295; SellPrice 0.1.0 + Vanilla+ RU1; FoodInspector 0.1.0.4 + Vanilla+ RU1; Quick Zoom 1.2.0 · package 0.22.1; Better Trolley 1.0.0 · package 0.22.1.
+
+Русское главное меню с восемью выбранными компонентами загружено; выход через «Выйти» завершился штатно, код 0. Принята проверка запуска и выхода 9 декабря в 00:04 МСК. Новая игровая сессия с полным составом и физические кнопки Deck отдельно не проверены.
+
+Подробности: https://elin-vanilla-plus-ru.pages.dev/
+Исходники: https://github.com/bouncemonster/elin-vanilla-plus-ru
+Все проекты: https://simundis.com/vanilla-plus/

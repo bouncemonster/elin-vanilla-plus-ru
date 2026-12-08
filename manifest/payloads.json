@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "project": "Elin · Vanilla+ RU",
+  "revision": "2026.12.08-r1",
+  "scope": "new_additions_only",
+  "payloads": [
+    {
+      "item_id": "3361606415",
+      "name": "Magic Tips",
+      "content_manifest": "4426710709350234310",
+      "author_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3361606415",
+      "kind": "directory",
+      "workshop_relative": "2135150/3361606415",
+      "stage_target": "game/Package/Mod_VanillaPlus_MagicTips",
+      "files": [
+        {
+          "path": "MagicTips.dll",
+          "bytes": 7168,
+          "sha256": "007510ef8a9630becacad29fac291fad5dc80d08c759e35e8b488b3502577ce3"
+        },
+        {
+          "path": "package.xml",
+          "bytes": 268,
+          "sha256": "49f268ad5d295e1cbbc42ba099b980d81484cb2fa64f2bf37ea24b598ffc3c33"
+        },
+        {
+          "path": "preview.jpg",
+          "bytes": 25327,
+          "sha256": "ebe10c0885ffc7033468914e8249a9f0b6010b4f3bec4dcc61e2d6109682178d"
+        }
+      ]
+    },
+    {
+      "item_id": "3368050530",
+      "name": "SellPrice",
+      "content_manifest": "5434004886486763468",
+      "author_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3368050530",
+      "kind": "directory",
+      "workshop_relative": "2135150/3368050530",
+      "stage_target": "game/Package/Mod_VanillaPlus_SellPrice",
+      "files": [
+        {
+          "path": "SellPrice.dll",
+          "bytes": 5632,
+          "sha256": "0234b87c2f16877920d8c3cf91def2a6c15ab6a0389df46bb66908d5db700053"
+        },
+        {
+          "path": "package.xml",
+          "bytes": 325,
+          "sha256": "220787859d85c201bd671e45921b69cc634c1f837fd8ad0712ed0a363629c14e"
+        },
+        {
+          "path": "preview.jpg",
+          "bytes": 43725,
+          "sha256": "b71d532fc16fe4d34b575ad8b494333e111cffdb833fc0b07898317eb1f6f7a5"
+        }
+      ]
+    },
+    {
+      "item_id": "3382730130",
+      "name": "FoodInspector",
+      "content_manifest": "9214994098574516768",
+      "author_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3382730130",
+      "kind": "directory",
+      "workshop_relative": "2135150/3382730130",
+      "stage_target": "game/Package/Mod_VanillaPlus_FoodInspector",
+      "files": [
+        {
+          "path": "flammpfeil.FoodInspector.dll",
+          "bytes": 13824,
+          "sha256": "3a6c7dd3fd0d424e622495918d696f6814245d29e3449d98b6b9b26681e33c1c"
+        },
+        {
+          "path": "package.xml",
+          "bytes": 373,
+          "sha256": "6aaf0259d9a164ec6b8219da8d74bde9d5f59cd35c64d9b87b31af5fae906eb2"
+        },
+        {
+          "path": "preview.jpg",
+          "bytes": 101239,
+          "sha256": "edaf93600976ec45a75a45e6ecf3a9e2737a7a332e9e610875daada08ab0fccd"
+        },
+        {
+          "path": "setting.json",
+          "bytes": 32,
+          "sha256": "b3bc6c406bfd046f6fa62f487d478718dfd5b776d24db87f3e5118ff066d324a"
+        },
+        {
+          "path": "src/Directory.Build.props",
+          "bytes": 179,
+          "sha256": "e1e6169369e3a6b411d79f19836402f474e00238456eeb5b6bbb4b040f5977c4"
+        },
+        {
+          "path": "src/project/EntryPoint.cs",
+          "bytes": 834,
+          "sha256": "a0b9132d9c2448824ff5c8020c5c262ca58fe724eecc52bc5dd04d0f6c35c230"
+        },
+        {
+          "path": "src/project/FoodInspector.csproj",
+          "bytes": 4572,
+          "sha256": "df073f7bd1aef8c2ffdfa0900e1955d54a9a7948142ef3eebf70b3b3a5cfd343"
+        },
+        {
+          "path": "src/project/Patch.cs",
+          "bytes": 7177,
+          "sha256": "ab7afe0861130f627527cd3afc4cf5906f3f5993f3d8a32acf55f7cf8816a757"
+        },
+        {
+          "path": "src/project/package.xml",
+          "bytes": 316,
+          "sha256": "f5568d857e7855e760504b0dcf6b42bdfa8e176776687fad004c679506507720"
+        },
+        {
+          "path": "src/solution.sln",
+          "bytes": 1420,
+          "sha256": "73490468576302f90c272ca21920d2785f7449772deb5d856d0dbf8a791ac89e"
+        }
+      ]
+    },
+    {
+      "item_id": "3399208286",
+      "name": "Quick Zoom",
+      "content_manifest": "7905314967742671365",
+      "author_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3399208286",
+      "kind": "directory",
+      "workshop_relative": "2135150/3399208286",
+      "stage_target": "game/Package/Mod_VanillaPlus_QuickZoom",
+      "files": [
+        {
+          "path": "ModOptionsUI.xml",
+          "bytes": 756,
+          "sha256": "b47b0a85724505c5dacc0d313597cdbb601d0b24e4032c8fc9bc1f38f65eec2d"
+        },
+        {
+          "path": "QuickZoom.dll",
+          "bytes": 13824,
+          "sha256": "66735a48deec5beb1419d87fa678bba1f3ad3397fa34f134b1a0022e838b330a"
+        },
+        {
+          "path": "package.xml",
+          "bytes": 375,
+          "sha256": "f32abad263428401ee3c6a7855d803dd7a674bbb94a95075afbde3dafc5566a3"
+        },
+        {
+          "path": "preview.jpg",
+          "bytes": 745067,
+          "sha256": "b9afd7ad7a8cf3a34d7d072d927af0ba07a037168c2ef7e48061e2e788b7485e"
+        }
+      ]
+    },
+    {
+      "item_id": "3415760150",
+      "name": "Better Trolley",
+      "content_manifest": "1688996221522097605",
+      "author_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3415760150",
+      "kind": "directory",
+      "workshop_relative": "2135150/3415760150",
+      "stage_target": "game/Package/Mod_VanillaPlus_BetterTrolley",
+      "files": [
+        {
+          "path": "BetterTrolley.dll",
+          "bytes": 7168,
+          "sha256": "f6ae1a5ec75c3a1cea63aa4f3e17678cf613ff3bfb05cae031d29de7b8b052a9"
+        },
+        {
+          "path": "package.xml",
+          "bytes": 392,
+          "sha256": "76a26b8d7bb32afebf348e50fc52db9baba7e1eb2b3b850c5c509d6d8b0486a5"
+        },
+        {
+          "path": "preview.jpg",
+          "bytes": 91241,
+          "sha256": "2ed90111c7731d7042374ec27662bcb1e3b1b6d950fca295080fb9e1ba647789"
+        }
+      ]
+    }
+  ]
+}

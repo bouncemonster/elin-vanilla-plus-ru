@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "references": [
+    {
+      "path": "BepInEx/core/BepInEx.Core.dll",
+      "bytes": 109056,
+      "sha256": "564ef60dd1ad79ca68673a898c1d7938aa9506dc306140f2a79c1cb537fd6442"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Unity.dll",
+      "bytes": 29184,
+      "sha256": "c3e3f96697c46a6f1e6df674b84f9de0648b0198ad33b7ca4a6981cdb519171c"
+    },
+    {
+      "path": "BepInEx/core/0Harmony.dll",
+      "bytes": 263168,
+      "sha256": "46f174258809de7b4b55e583844d7bd879b65cc590844a86033d04504f8ce2a4"
+    },
+    {
+      "path": "Elin_Data/Managed/mscorlib.dll",
+      "bytes": 4631552,
+      "sha256": "066a409f9228c9478d506d769978f0065fa42f9ccc97bfa266ee4451f4cbafad"
+    },
+    {
+      "path": "Elin_Data/Managed/System.dll",
+      "bytes": 2639360,
+      "sha256": "b271ae651c463425d5f4e55579bd1fba4af246cce549e322e47f5b463783b326"
+    },
+    {
+      "path": "Elin_Data/Managed/System.Core.dll",
+      "bytes": 1113088,
+      "sha256": "771dbf3f43fe24a8849ae78dc9640e3db9127d543f121e9a00740d71ef9ccab6"
+    },
+    {
+      "path": "Elin_Data/Managed/Elin.dll",
+      "bytes": 3557376,
+      "sha256": "f2b9a5a4315c99e3a62eb54f993fb1768ed8d726094a47582a03154ad4a921f5"
+    },
+    {
+      "path": "Elin_Data/Managed/Plugins.BaseCore.dll",
+      "bytes": 174080,
+      "sha256": "694fcc3f905ce7498564c4a68b76716dce167c37d7ea6b651008faac2a9f69a7"
+    },
+    {
+      "path": "Elin_Data/Managed/Plugins.UI.dll",
+      "bytes": 268288,
+      "sha256": "c0eca43cfddd8cc209b509bb35b9cb28f6f8265214dbc60fb3b2ac862dc51157"
+    },
+    {
+      "path": "Elin_Data/Managed/UnityEngine.dll",
+      "bytes": 111352,
+      "sha256": "9a12de40d47d4c054025d79c2243b8abc781a662336af2068440b2cb67d14c1e"
+    },
+    {
+      "path": "Elin_Data/Managed/UnityEngine.CoreModule.dll",
+      "bytes": 1275640,
+      "sha256": "6305c82c17ffe111a016e8d8ca3e8b2d9203980b4f58cb6e90171e5629994290"
+    },
+    {
+      "path": "Elin_Data/Managed/UnityEngine.TextRenderingModule.dll",
+      "bytes": 37624,
+      "sha256": "08af4550bccab28a7d1b59a4ec9690c32e2ac75e19ff4ebbd61e0ef65d9f7778"
+    },
+    {
+      "path": "Elin_Data/Managed/UnityEngine.UI.dll",
+      "bytes": 236544,
+      "sha256": "80453cf58038f92cc3bbaa4ba98b86e688265b92de52d684cc2e9718a7866a91"
+    },
+    {
+      "path": "Elin_Data/Managed/netstandard.dll",
+      "bytes": 90112,
+      "sha256": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5"
+    },
+    {
+      "path": "Elin_Data/Managed/UnityEngine.UIModule.dll",
+      "bytes": 34552,
+      "sha256": "6935840627678481761e168e19a51e8be837812fc458ae8ebc37d02760e725de"
+    }
+  ],
+  "foodinspector_sources": {
+    "src/project/EntryPoint.cs": {
+      "bytes": 834,
+      "sha256": "a0b9132d9c2448824ff5c8020c5c262ca58fe724eecc52bc5dd04d0f6c35c230"
+    },
+    "src/project/Patch.cs": {
+      "bytes": 7177,
+      "sha256": "ab7afe0861130f627527cd3afc4cf5906f3f5993f3d8a32acf55f7cf8816a757"
+    }
+  },
+  "patch": {
+    "bytes": 3993,
+    "sha256": "d4c67783eb55e6a3974a25c45edd45a3f00f3539f6e924e66e2ac96b48d7ceb8"
+  },
+  "sellprice_source": {
+    "bytes": 1286,
+    "sha256": "2f4f037c305b30f60c6e4b8721889f69f4372a2d917b8246176a947c1c033889"
+  },
+  "patched_sources": {
+    "src/project/EntryPoint.cs": {
+      "bytes": 900,
+      "sha256": "75ec3dc83dfabc7356842169870d5120a1e76e4c0737ddc93a6b365a1248207a"
+    },
+    "src/project/Patch.cs": {
+      "bytes": 7802,
+      "sha256": "2911a26d55336a8bddac989ade5e1fcda01b4bb3e140613ec6cc0699b9c4b8fa"
+    }
+  },
+  "reference_policy": "Owned local game only; these DLLs are not included or downloaded by this project"
+}

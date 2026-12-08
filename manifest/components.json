@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "project": "Elin · Vanilla+ RU",
+  "revision": "2026.12.08-r2",
+  "date": "2026-12-09",
+  "game_version": "Elin 0.23.362.1 · Steam build 26882702",
+  "components": [
+    {
+      "name": "Elin Russian",
+      "version": "0.23.362 · авторский ресурс",
+      "workshop_id": "3365510119",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3365510119",
+      "role": "Русский текст основной игры; сохранено корректное размещение ресурса в _Translation.",
+      "author": "DimakSerpg"
+    },
+    {
+      "name": "Compare Equipment",
+      "version": "2.0.0",
+      "workshop_id": "3367930132",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3367930132",
+      "role": "Сравнение предмета с надетым, включая спутника, контейнеры, магазин и поиск; уже содержит русский ресурс.",
+      "author": "DK"
+    },
+    {
+      "name": "Grid Status",
+      "version": "DLL 1.1.1 · package 0.23.351",
+      "workshop_id": "3705093639",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3705093639",
+      "role": "Сведения о выбранной клетке; сохранён ранее установленный вариант.",
+      "author": "Krois0s"
+    },
+    {
+      "name": "Magic Tips",
+      "version": "package 0.23.295",
+      "workshop_id": "3361606415",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3361606415",
+      "role": "Пояснения эффектов заклинаний на жезлах, книгах и свитках. Авторский актуальный вариант пропускает Rod of Wishes.",
+      "author": "WeaselOfDeath"
+    },
+    {
+      "name": "SellPrice",
+      "version": "0.1.0 + Vanilla+ RU1",
+      "workshop_id": "3368050530",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3368050530",
+      "role": "Внутренняя ценность предмета в подсказке. Наш русский текст «Ценность»; формула автора сохранена.",
+      "author": "air1068"
+    },
+    {
+      "name": "FoodInspector",
+      "version": "0.1.0.4 + Vanilla+ RU1",
+      "workshop_id": "3382730130",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3382730130",
+      "role": "Таблица влияния еды на характеристики. Наши восемь коротких русских обозначений; расчёт питания не изменён.",
+      "author": "Furia / flammpfeil"
+    },
+    {
+      "name": "Quick Zoom",
+      "version": "1.2.0 · package 0.22.1",
+      "workshop_id": "3399208286",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3399208286",
+      "role": "Переключение масштаба обычной и глобальной карты между 100% и 150%.",
+      "author": "larles-green"
+    },
+    {
+      "name": "Better Trolley",
+      "version": "1.0.0 · package 0.22.1",
+      "workshop_id": "3415760150",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3415760150",
+      "role": "Явное использование или ожидание на вагонетке вместо немедленного автоматического отправления.",
+      "author": "larles-green"
+    }
+  ],
+  "load_order": [
+    "elin_language_Russian0",
+    "dk.elinplugins.equipmentcomparison",
+    "KK_GridStatus",
+    "magic_tips",
+    "air1068.elin.sellprice",
+    "flammpfeil.FoodInspector",
+    "larles.elinplugins.quickzoom",
+    "larles.elinplugins.bettertrolley"
+  ],
+  "installation": {
+    "status": "INSTALLED_EXACT_READBACK_NOT_NATIVE_VERIFIED",
+    "profile_sha256": "686f54c1d742fdbfbf074f16bc67f34f6a7315da1a449c245e994eff57191ea6",
+    "added_items": [
+      "3361606415",
+      "3368050530",
+      "3382730130",
+      "3399208286",
+      "3415760150"
+    ],
+    "finished_utc": "2026-12-08T20:45:19.734936+00:00",
+    "save_files_read_or_written": false
+  },
+  "public_package_scope": "source, manifests, owned translation changes, settings and stage-only recipe; no game or third-party binary mirror",
+  "native_acceptance": {
+    "scope": "menu and normal exit",
+    "application_exit_code": 0,
+    "personal_world_opened": false,
+    "status_text": "Русское главное меню с восемью выбранными компонентами загружено; выход через «Выйти» завершился штатно, код 0. Принята проверка запуска и выхода 9 декабря в 00:04 МСК. Новая игровая сессия с полным составом и физические кнопки Deck отдельно не проверены.",
+    "evidence_sha256": {
+      "elin-native-menu-observed.json": "9eba30d7ecbcbbeff16f7eb8e1293d0890b58a891ea28e4315f288eb7333161b",
+      "elin-final-factorio-check.json": "fa49775ed4c8befddfea5e103f9583c776e093df1bad7d40f0d5294af7151276"
+    }
+  }
+}
