@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "record": "elin-2026.12.08-r2-native-acceptance-2026-12-09",
+  "scope": "Short native QA world, save, natural exit, restore in a new process; limited Russian tooltip observation.",
+  "game_version": "0.23.362.1",
+  "steam_build": "26882702",
+  "composition_revision": "2026.12.08-r2",
+  "component_count": 8,
+  "profile_manifest_sha256": "686f54c1d742fdbfbf074f16bc67f34f6a7315da1a449c245e994eff57191ea6",
+  "controller_sha256": "6ef13fc6aa4e67d4eac0b2f9cbb19fc611f717df773721e34f805ebde2228ec5",
+  "load_order": [
+    "elin_language_Russian0",
+    "dk.elinplugins.equipmentcomparison",
+    "KK_GridStatus",
+    "magic_tips",
+    "air1068.elin.sellprice",
+    "flammpfeil.FoodInspector",
+    "larles.elinplugins.quickzoom",
+    "larles.elinplugins.bettertrolley"
+  ],
+  "native_executor": "Root coordinator; documentation preparation did not repeat the game sessions.",
+  "actual_native_sessions": [
+    1,
+    3
+  ],
+  "failed_dispatch2": {
+    "game_started": false,
+    "reason": "Mistaken reuse of session1 unit",
+    "counted_as_native_session": false
+  },
+  "session1": {
+    "terminal_receipt_utc": "2026-12-09T16:35:38.561397+00:00",
+    "exact_exit_event_time_not_supplied": true,
+    "status": "NATURAL_EXIT_ZERO_NO_GAMES",
+    "natural_exit_code": 0,
+    "russian_panels_observed": [
+      "SellPrice",
+      "FoodInspector"
+    ],
+    "after_save_frame_sha256": "cdedc5cdf14eeef829e054c0a3dd240a64959ee40a14b89dcf2e32c2a81431bb"
+  },
+  "session3": {
+    "live_restored_frame_utc": "2026-12-09T16:38:20.958409Z",
+    "live_restored_frame_sha256": "85bd3ff5116d2774498f92c3395c701245ec0ab5a93b6ccb4c04f5e813431dd0",
+    "save_list_frame_sha256": "a15f2a984004515924a237b9751a6f28fb74dd0363c8b810ca073e58ad7a6e14",
+    "exit_event_utc_root_reported": "2026-12-09T16:39:29.850445Z",
+    "terminal_receipt_utc": "2026-12-09T16:39:48.582852+00:00",
+    "status": "NATURAL_EXIT_ZERO_NO_GAMES",
+    "natural_exit_code": 0,
+    "cold_restore_in_new_process": true,
+    "same_position_inventory_character_state_root_observed": true
+  },
+  "qa_save_metadata": {
+    "world_identifier": "world_1",
+    "session1_game": {
+      "bytes": 814164,
+      "sha256": "d7a8da3db161611f6321c00f90a35c7c3c71f77e8b3f8bdebcce144d92a6d839"
+    },
+    "session3_game": {
+      "bytes": 814163,
+      "sha256": "0d9c18c4329b4a86a1076e5d78f2b840d4a638ca149e03ac49df2e0d905bde8b"
+    },
+    "session1_index": {
+      "bytes": 889,
+      "sha256": "f7bc9078805cc1f480b3816820c235c84fbb3c8153a4e585366558a6cf701065"
+    },
+    "session3_index": {
+      "bytes": 889,
+      "sha256": "e4bf133a2b3fd6ab553889712673f7d90d7badedceda8c188d06eca2a4c5b5ba"
+    },
+    "active_mods_chunk_same_in_both_sessions": {
+      "bytes": 427,
+      "sha256": "16be1ef6b796eeef7c7b4a70d4c6c8016bff418fa1e7e02f03b8351b1ef30b12"
+    },
+    "save_bytes_distributed": false,
+    "whole_save_tree_byte_identity_claimed": false
+  },
+  "profile_source_unchanged_root_verified": true,
+  "excluded_captures": [
+    {
+      "capture": "23",
+      "method": "Spectacle",
+      "reason": "Partial unusable"
+    },
+    {
+      "capture": "30",
+      "method": "ffmpeg",
+      "reason": "Stale"
+    },
+    {
+      "capture": "31",
+      "method": "ffmpeg",
+      "reason": "Stale"
+    }
+  ],
+  "diagnostics": {
+    "scope": "Archived session1 log and pinned static primary source; selected session3 errors retained separately.",
+    "archive_player_log_sha256": "d9caafa129862c7aa42fa6c4af6a196e41df7b0b303345527381d6cdec6ba6ef",
+    "session3_player_log_sha256": "0401dfb36f290e2a5c67bf6b67a00653e4203373bac98cbe473c549efdf3eec6",
+    "proton_optional_amdxcffx64": {
+      "status": "EXPLAINED_OPTIONAL_NO_FIX_NEEDED_FOR_PINNED_VERSION",
+      "source_optional_true": true,
+      "pinned_proton_sha256": "35ba91bd4b541cd964c94c54fc6c11a856402a0646475c7bf60ffc222ad3e847"
+    },
+    "steamworks_exception": {
+      "phase": "After Quit inside SteamInput.Shutdown / App.Application_quitting",
+      "startup_initialization_failure_proven": false,
+      "exact_lifecycle_cause_resolved": false
+    },
+    "steam_app_list_http_404": {
+      "phase": "Before mod initialization; separate failed lookup",
+      "provider_url_or_stack_known": false,
+      "causal_link_to_shutdown_proven": false
+    },
+    "unsupported_shaders": {
+      "assets": [
+        "Custom/UI/RadialBlur",
+        "Applibot/UI/Dissolve"
+      ],
+      "effect_impact_fully_identified": false,
+      "fixed": false
+    },
+    "dotween_session1": {
+      "aggregate_errors": 725,
+      "missing_target_or_field": 722,
+      "startup": 3,
+      "individual_targets_callers_times_available": false,
+      "fixed": false,
+      "same_counter_observed_in_session3_selected_lines": false
+    },
+    "safe_runtime_diff_in_own_source_proven": false,
+    "runtime_fix_applied": false,
+    "zero_errors_claimed": false
+  },
+  "limits": {
+    "short_initial_world_only": true,
+    "all_eight_components_exhaustively_tested": false,
+    "complete_russian_coverage_claimed": false,
+    "physical_controller_buttons_tested": false,
+    "long_campaign_tested": false,
+    "performance_benchmark": false
+  },
+  "evidence_sha256": {
+    "session1_terminal": "530dc003e158f609f9e9df71ea4696b4205a61a2bd6bc4e15a3ac3be1ba9f7fc",
+    "session3_terminal": "6a5ee0f162f22b162412b92fe802ab2646cd9631fda9349ce925610e5d3aeacc",
+    "diagnosis": "0c4f497b3644dd76133bb12b560fc7927c26810223eefab28c1e06ee45f29b5c"
+  },
+  "publication_scope": "Documentation and compact provenance only. No binaries, raw logs, save data, account identifiers, absolute private paths, runtime code or mod pins included in this change."
+}
