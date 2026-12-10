@@ -88,13 +88,27 @@ CWL не добавлен как лишний базовый слой, а Restoc
 
 Нужны Python 3.9 или новее, купленная игра и уже полученные через Steam Workshop авторские пакеты. В таблице приведены все подписки. Если Workshop обновился после этой ревизии, проверка остановится: новую версию нужно отдельно согласовать с составом, автоматического отката игры нет.
 
-Команда рассчитана на стандартное расположение Steam в Linux. Каталог Downloads должен существовать, а выбранная выходная папка — отсутствовать. Для другой библиотеки задайте её существующий steamapps/workshop/content. Вместо --output можно выполнить --verify-only для проверки без записи.
+На Steam Deck откройте терминал в папке исходников. Каталог Downloads должен существовать, а папка для результата должна быть новой. Для другой библиотеки укажите её steamapps/workshop/content. Вместо --output и пути к результату можно передать --verify-only для проверки без записи.
 
 
 ```bash
 python3 scripts/prepare_mods.py \
   --workshop-root "$HOME/.local/share/Steam/steamapps/workshop/content" \
   --output "$HOME/Downloads/elin-vanilla-plus-ru-20261208"
+```
+
+## Подготовить дополнения в Windows
+
+Откройте PowerShell в папке исходников. Для библиотеки Steam на другом диске в первой строке укажите её папку steamapps. Дождитесь загрузки подписанных модов в Steam перед подготовкой.
+
+Скрипт подготовит пять дополнений в новой папке профиля пользователя. После успешной проверки откройте game/Package и перенесите пакеты в отдельную копию Elin по инструкции ниже. Три базовых компонента установите по авторским ссылкам из таблицы.
+
+
+```powershell
+$steamApps = 'C:\Program Files (x86)\Steam\steamapps'
+$workshop = Join-Path $steamApps 'workshop\content'
+$output = Join-Path $env:USERPROFILE 'elin-vanilla-plus-ru-20261208'
+py -3 .\scripts\prepare_mods.py --workshop-root $workshop --output $output
 ```
 
 ## Размещение при самостоятельной сборке
